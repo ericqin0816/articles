@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="490" viewBox="0 0 860 490" role="img" aria-labelledby="title description">
+  <title id="title">Cheaper code generation shifts supply to the right</title>
+  <desc id="description">Illustrative graph with price per routine coding task on the vertical axis and quantity on the horizontal axis. Demand is held constant. The initial supply curve crosses demand at a higher price and lower quantity than the new supply curve.</desc>
+  <rect width="860" height="490" rx="18" fill="#faf8f2"/>
+  <g font-family="Arial, sans-serif" fill="#221e1a">
+    <text x="46" y="52" font-size="27" font-weight="700">When routine coding gets cheaper</text>
+    <text x="46" y="80" font-size="16" fill="#554d43">Illustrative market for routine coding tasks, with demand held fixed</text>
+    <path d="M108 110V396H808" stroke="#332e28" stroke-width="2" fill="none"/>
+    <path d="M108 248H385V396M108 275H487V396" stroke="#898074" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+    <path d="M146 185L782 352" stroke="#292723" stroke-width="3.5" fill="none"/>
+    <path d="M184 359L626 115" stroke="#23677d" stroke-width="4" fill="none"/>
+    <path d="M335 359L777 115" stroke="#9d4b19" stroke-width="4" fill="none"/>
+    <path d="M416 197H580m-12-6 12 6-12 6" stroke="#70665a" stroke-width="1.6" fill="none"/>
+    <text x="440" y="186" font-size="14" fill="#554d43">Supply shifts right</text>
+    <circle cx="385" cy="248" r="6" fill="#23677d" stroke="#faf8f2" stroke-width="2"/>
+    <circle cx="487" cy="275" r="6" fill="#9d4b19" stroke="#faf8f2" stroke-width="2"/>
+    <text x="397" y="241" font-size="16" font-weight="700" fill="#23677d">E₀</text>
+    <text x="500" y="267" font-size="16" font-weight="700" fill="#9d4b19">E₁</text>
+    <text x="587" y="108" font-size="16" font-weight="700" fill="#23677d">Supply S₀</text>
+    <text x="727" y="108" font-size="16" font-weight="700" fill="#9d4b19">Supply S₁</text>
+    <text x="744" y="377" font-size="16" font-weight="700">Demand</text>
+    <text x="92" y="253" text-anchor="end" font-size="16">P₀</text>
+    <text x="92" y="280" text-anchor="end" font-size="16">P₁</text>
+    <text x="385" y="420" text-anchor="middle" font-size="16">Q₀</text>
+    <text x="487" y="420" text-anchor="middle" font-size="16">Q₁</text>
+    <text x="458" y="458" text-anchor="middle" font-size="17">Quantity of routine coding tasks</text>
+    <text x="53" y="253" text-anchor="middle" transform="rotate(-90 53 253)" font-size="17">Price per task</text>
+  </g>
+</svg>

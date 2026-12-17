@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What happens when everyone takes the advice to sell shovels?">
+  <title>Everyone Has a Shovel Now · Eric Qin</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="frame masthead"><a href="../">Eric Qin</a><a href="https://github.com/ericqin0816">GitHub</a></header>
+  <main class="frame">
+    <article>
+      <h1>Everyone Has a Shovel Now</h1>
+      <p class="byline">Eric Qin · <time datetime="2026-12-16">December 16, 2026</time></p>
+      <p>There’s a thing people tell you to do in a gold rush. Sell shovels. It’s good advice if you get there early enough. When gold was discovered at Sutter’s Mill in 1848, anyone who wanted to go looking for it needed supplies first. The person selling them got paid before the person buying them knew whether there was any gold in his claim.</p>
+      <p>What happens if everyone takes that advice?</p>
+      <p>You get a lot of shovel shops. At first that’s great for the miners. A shovel is cheaper, and someone who might have stayed home can afford to have a go. But the next person to open a shop has a harder question to answer. Why would anyone cross the street to buy his shovel?</p>
+      <p>I think that’s a useful way to look at coding agents. Each new agent makes it easier to get code written. The better they get, the more things you can afford to try. And the more alike they become on the jobs you actually give them, the harder it is to charge for being one more place to do those jobs.</p>
+      <p>There’s a graph for this in introductory economics. Put the price of a routine coding task on one axis and the number of tasks on the other. If the task gets cheaper to supply, the supply curve moves right. With demand held fixed, you get a lower price and more work gets done. In practice there’s another effect. Some jobs that used to be too expensive to bother with become worth doing. Think of the little tool someone could have built for the office years ago, except it was easier to keep fixing the spreadsheet.</p>
+      <figure>
+        <img src="supply-and-demand.svg" alt="Supply and demand graph showing a rightward supply shift, a lower equilibrium price, and a higher equilibrium quantity." width="860" height="490">
+        <figcaption>With demand held fixed, cheaper production means a lower price and more work done.</figcaption>
+      </figure>
+      <p>Imagine this going further than you expect. An hour’s worth of routine coding costs a penny. Someone in operations makes a little app on Friday that tells the support team how much to refund a customer. On Monday someone asks what happens if the customer returns one thing from a discounted bundle. The app gives you a number. Who knows whether it’s the right number?</p>
+      <p>That question gets easier to see when the code is cheap. You can afford to build the app in the first place. You might even build three versions. You still need someone who understands the store’s policy to tell you what should happen, and some way to check that the next change preserves it. If the support team starts using the app every day, someone will have to own it.</p>
+      <p>I like Vercel as an example of how much work can hide in the step after writing code. Push a change and you can send someone a link to try it. That sounds small once you’re used to it. Before you have the link, getting someone to look at your change can be a whole task of its own. When people can make dozens of little apps, there are more steps like that worth making easy. Who can open this? Which one are we still using? Can I change it without breaking the thing the warehouse does at four every afternoon?</p>
+      <p>There’s probably still room for better shovels. If you can dig on ground where everyone else’s shovel breaks, you have something to sell. I’d want to know where that ground is before building a coding agent. The quickest way to find out might be to sit with someone who already has one and watch for the moment they stop using it. They may spend the next hour checking something by hand. You can ask them to show you how.</p>
+      <p>That’s where I’d look for a company. If you make that hour go away and the same person comes back the next week, you’ve learned something a good demo can’t tell you. You know what they needed the shovel for.</p>
+      <p class="sources"><a href="https://www.loc.gov/collections/california-first-person-narratives/articles-and-essays/early-california-history/discovery-of-gold/">Gold Rush history</a> · <a href="https://openstax.org/books/principles-economics-3e/pages/3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process">Supply and demand</a> · <a href="https://vercel.com/docs/deployments">Vercel deployments</a></p>
+    </article>
+  </main>
+  <footer class="frame footer"><a href="../">Articles</a><a href="https://github.com/ericqin0816/articles">Site source</a></footer>
+</body>
+</html>
